@@ -1,23 +1,47 @@
-# Heart Failure Prediction
+# 🫀 Heart Failure Prediction Model
 
-This project focuses on building and evaluating machine learning models to predict mortality risk in patients with heart failure.
-
-## 📊 Exploratory Data Analysis (EDA)
-Here is the distribution of the key clinical features and data analysis visualizations:
-
-![Data Distribution](images/data_distribution.jpeg)
-![Feature Count Plots](images/feature_counts.jpeg)
-
-## 📈 Model Performance
-The Random Forest model achieved the best performance with an accuracy of 86%. Below is the Confusion Matrix for the best-performing model:
-
-![Confusion Matrix](images/best_model_matrix.jpeg)
-
-## 🛠 Tech Stack
-- Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-
-## 🔗 Dataset
-Sourced from [Heart Failure Clinical Records Dataset](https://www.kaggle.com/datasets/andrewmvd/heart-failure-clinical-data/data).
+## 📝 Project Overview
+This project focuses on building and evaluating machine learning models to predict mortality risk in patients with heart failure. We analyze key clinical factors to provide accurate risk assessments using various data science methodologies.
 
 ---
-*Project Team: Rahaf Ahmed, Ruba Alghamdi, Ghadeer Hamdi.*
+
+## 📊 Exploratory Data Analysis (EDA)
+Understanding the data distribution is the critical first step toward building a robust model.
+
+| Feature Distribution | Feature Counts |
+| :--- | :--- |
+| ![Data Distribution](data_distribution.jpeg) | ![Feature Counts](feature_counts.jpeg) |
+
+---
+
+## 🚀 Model Performance
+After testing various algorithms, the **Random Forest** model emerged as the top performer with an accuracy of 86%.
+
+### Best Model Analysis (Random Forest)
+- **Accuracy:** 86%
+- **Precision:** 83%
+- **Recall:** 80%
+- **F1-Score:** 82%
+
+![Confusion Matrix](best_model_matrix.jpeg)
+
+---
+
+## 🛠 Tech Stack
+- **Languages:** Python
+- **Libraries:** `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`
+- **Tools:** Jupyter Notebook, Git
+
+---
+
+## 👥 Project Team
+This project was a collaborative effort by:
+
+- **Rahaf Ahmed**
+- **Ruba Alghamdi**
+- **Ghadeer Hamdi**
+
+---
+
+## 🔗 Dataset
+Sourced from [Kaggle - Heart Failure Clinical Records](https://www.kaggle.com/datasets/andrewmvd/heart-failure-clinical-data/data).
